@@ -1,0 +1,15 @@
+[
+    {
+        "username": "batman",
+        "items": [
+            {
+                "product_id": 3,
+                "product": "kawasaki n H2",
+                "quantity": 1,
+                "unit_price": 12000,
+                "total": 12000
+            }
+        ],
+        "total": 12000
+    }
+]

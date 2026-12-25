@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "yamaha R7",
+        "price": 9500,
+        "quantity": 4
+    },
+    {
+        "id": 2,
+        "name": "yamaha R3",
+        "price": 5500,
+        "quantity": 3
+    },
+    {
+        "id": 3,
+        "name": "kawasaki n H2",
+        "price": 12000,
+        "quantity": 0
+    },
+    {
+        "id": 4,
+        "name": "kawasaki n 650",
+        "price": 8000,
+        "quantity": 2
+    },
+    {
+        "id": 5,
+        "name": "BMW M 1000RR",
+        "price": 22000,
+        "quantity": 1
+    },
+    {
+        "id": 6,
+        "name": "Honda Cb 1300",
+        "price": 9500,
+        "quantity": 0
+    },
+    {
+        "id": 7,
+        "name": "yamaha TMAX 560",
+        "price": 6500,
+        "quantity": 1
+    },
+    {
+        "id": 8,
+        "name": "yamaha  MT 09 ",
+        "price": 10899,
+        "quantity": 5
+    },
+    {
+        "id": 9,
+        "name": "kawasaki Z 900",
+        "price": 10000,
+        "quantity": 1
+    },
+    {
+        "id": 10,
+        "name": "kawasaki 650",
+        "price": 10400,
+        "quantity": 2
+    }
+]
